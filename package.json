@@ -1,0 +1,41 @@
+{
+  "name": "mcvideo",
+  "version": "1.0.0",
+  "description": "Calm block-world short films from story scripts – with an MCP server for Claude",
+  "main": "src/mcp-server.js",
+  "scripts": {
+    "test": "node scripts/check-examples.js",
+    "mcp": "node src/mcp-server.js",
+    "render": "node src/cli.js render",
+    "preview": "node src/cli.js preview",
+    "check": "node src/cli.js check",
+    "docs": "node scripts/gen-docs.js"
+  },
+  "keywords": [
+    "mcp",
+    "voxel",
+    "video",
+    "threejs",
+    "text-to-speech",
+    "storytelling"
+  ],
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT",
+  "bin": {
+    "mcvideo": "src/cli.js",
+    "mcvideo-mcp": "src/mcp-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bonbon08/mcvideo.git"
+  }
+}

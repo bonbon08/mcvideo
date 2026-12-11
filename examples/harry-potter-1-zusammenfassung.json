@@ -1,0 +1,783 @@
+{
+  "title": "Harry Potter und der Stein der Weisen",
+  "subtitle": "Die Geschichte in drei Minuten – eine Fan-Zusammenfassung",
+  "format": "vertical",
+  "language": "de",
+  "music": {
+    "mood": "warm",
+    "volume": 0.5
+  },
+  "end_card": "Fan-Zusammenfassung nach dem Roman von J. K. Rowling · kein offizielles Werk",
+  "cast": {
+    "harry": {
+      "name": "Harry",
+      "gender": "m",
+      "pitch": "+18Hz",
+      "rate": "+4%",
+      "look": {
+        "skin": "#e8bc98",
+        "hair": "#1c1612",
+        "hair_style": "short",
+        "shirt": "#7a1f24",
+        "shirt2": "#d9a521",
+        "shirt_style": "jacket",
+        "long_sleeves": true,
+        "pants": "#2b2b33",
+        "shoes": "#1a1a1a",
+        "eyes": "#2f8a3a",
+        "accessory": "glasses",
+        "small": true
+      }
+    },
+    "ron": {
+      "name": "Ron",
+      "gender": "m",
+      "pitch": "+14Hz",
+      "rate": "+6%",
+      "look": {
+        "skin": "#f0c8a8",
+        "hair": "#c8501f",
+        "hair_style": "short",
+        "shirt": "#4a3a6a",
+        "long_sleeves": true,
+        "pants": "#3a3a3a",
+        "shoes": "#2a2a2a",
+        "eyes": "#3a6ac0",
+        "small": true
+      }
+    },
+    "hermine": {
+      "name": "Hermine",
+      "gender": "f",
+      "pitch": "+15Hz",
+      "rate": "+6%",
+      "look": {
+        "skin": "#e6b994",
+        "hair": "#6a4426",
+        "hair_style": "long",
+        "shirt": "#2a2a30",
+        "shirt2": "#7a1f24",
+        "shirt_style": "jacket",
+        "long_sleeves": true,
+        "pants": "#5a5a60",
+        "shoes": "#1a1a1a",
+        "eyes": "#5a3a1a",
+        "small": true
+      }
+    },
+    "hagrid": {
+      "name": "Hagrid",
+      "gender": "m",
+      "rate": "-6%",
+      "look": {
+        "skin": "#d9a07a",
+        "hair": "#2a1d14",
+        "hair_style": "long",
+        "shirt": "#5a4030",
+        "long_sleeves": true,
+        "pants": "#3a2c20",
+        "shoes": "#2a1d14",
+        "eyes": "#1a1a1a",
+        "accessory": "beard",
+        "scale": 1.35
+      }
+    },
+    "dumbledore": {
+      "name": "Dumbledore",
+      "preset": "zauberer",
+      "gender": "m",
+      "rate": "-10%",
+      "look": {
+        "shirt": "#5a2a7a",
+        "pants": "#5a2a7a",
+        "long_sleeves": true,
+        "accessory": "beard",
+        "beard": "#e8e8e8"
+      }
+    },
+    "quirrell": {
+      "name": "Quirrell",
+      "gender": "m",
+      "rate": "-4%",
+      "look": {
+        "skin": "#e0c0a8",
+        "hair": "#6a2a6a",
+        "hair_style": "cap",
+        "cap": "#7a3a8a",
+        "shirt": "#3a3040",
+        "long_sleeves": true,
+        "pants": "#2a2430",
+        "eyes": "#5a6a7a"
+      },
+      "voice": "en-US-AndrewMultilingualNeural"
+    },
+    "vernon": {
+      "name": "Onkel Vernon",
+      "gender": "m",
+      "look": {
+        "skin": "#e8a888",
+        "hair": "#4a3a2a",
+        "hair_style": "short",
+        "shirt": "#5a6a5a",
+        "shirt2": "#e8e8e8",
+        "shirt_style": "jacket",
+        "long_sleeves": true,
+        "pants": "#3a3a3a",
+        "eyes": "#3a3a3a",
+        "accessory": "beard"
+      }
+    },
+    "hedwig": {
+      "type": "chicken",
+      "look": {
+        "color": "#f4f4f4"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "set": "village",
+      "time": "morning",
+      "chapter": "Ein ganz normaler Vorort",
+      "actors": {
+        "harry": {
+          "at": [
+            -1.2,
+            2.5
+          ]
+        },
+        "vernon": {
+          "at": [
+            1.6,
+            2.2
+          ]
+        }
+      },
+      "beats": [
+        {
+          "narrate": "Harry wächst bei seinem Onkel und seiner Tante auf. Er schläft in einem Schrank unter der Treppe, und niemand erzählt ihm, wer seine Eltern wirklich waren."
+        },
+        {
+          "say": "vernon",
+          "text": "Und keine Fragen, Junge. Kein einziges Wort über diese Briefe!",
+          "emotion": "angry",
+          "actions": [
+            {
+              "who": "vernon",
+              "do": "point"
+            }
+          ]
+        },
+        {
+          "say": "harry",
+          "text": "Aber sie sind doch an mich adressiert.",
+          "emotion": "sad",
+          "actions": [
+            {
+              "who": "harry",
+              "do": "look_down"
+            }
+          ]
+        },
+        {
+          "narrate": "Die Briefe hören nicht auf. Hunderte. Bis an seinem elften Geburtstag jemand an die Tür klopft."
+        }
+      ]
+    },
+    {
+      "set": "beach",
+      "time": "night",
+      "weather": "rain",
+      "chapter": "Die Hütte auf dem Felsen",
+      "build": [
+        {
+          "structure": "house",
+          "at": [
+            0,
+            -6
+          ],
+          "style": "stone"
+        }
+      ],
+      "actors": {
+        "harry": {
+          "at": [
+            -1.3,
+            0.5
+          ]
+        },
+        "hagrid": {
+          "at": [
+            1.5,
+            0.2
+          ]
+        }
+      },
+      "beats": [
+        {
+          "camera": {
+            "shot": "establishing"
+          },
+          "wait": 2.5
+        },
+        {
+          "say": "hagrid",
+          "text": "Harry. Du bist ein Zauberer. Und ein verdammt guter, wenn du ein bisschen Übung hast.",
+          "emotion": "happy",
+          "actions": [
+            {
+              "who": "hagrid",
+              "do": "give"
+            }
+          ]
+        },
+        {
+          "say": "harry",
+          "text": "Ein was? Ich bin doch nur Harry.",
+          "emotion": "surprised"
+        },
+        {
+          "say": "hagrid",
+          "text": "Deine Eltern waren die mutigsten Hexen und Zauberer, die ich kannte. Und in Hogwarts wartet ein Platz auf dich.",
+          "actions": [
+            {
+              "who": "hagrid",
+              "do": "nod"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "who": "harry",
+              "do": "hold",
+              "item": "book"
+            },
+            {
+              "who": "harry",
+              "do": "emote",
+              "emotion": "happy"
+            }
+          ],
+          "camera": {
+            "shot": "closeup",
+            "on": "harry",
+            "front": true
+          },
+          "wait": 1.8
+        }
+      ]
+    },
+    {
+      "set": "lake",
+      "time": "sunset",
+      "chapter": "Hogwarts",
+      "music": "adventurous",
+      "build": [
+        {
+          "structure": "tower",
+          "at": [
+            -9,
+            -13
+          ]
+        },
+        {
+          "structure": "tower",
+          "at": [
+            9,
+            -13
+          ]
+        },
+        {
+          "structure": "wall",
+          "at": [
+            0,
+            -13
+          ],
+          "length": 13,
+          "height": 7,
+          "block": "stone_bricks"
+        },
+        {
+          "structure": "portal_frame",
+          "at": [
+            0,
+            -12
+          ]
+        },
+        {
+          "structure": "lamp",
+          "at": [
+            -3,
+            -4
+          ]
+        },
+        {
+          "structure": "lamp",
+          "at": [
+            3,
+            -4
+          ]
+        }
+      ],
+      "actors": {
+        "harry": {
+          "at": [
+            -1.5,
+            1.5
+          ],
+          "facing": [
+            0,
+            -12
+          ]
+        },
+        "ron": {
+          "at": [
+            0.8,
+            2.6
+          ],
+          "facing": [
+            0,
+            -12
+          ]
+        },
+        "hermine": {
+          "at": [
+            2.6,
+            1
+          ],
+          "facing": [
+            0,
+            -12
+          ]
+        },
+        "hedwig": {
+          "at": [
+            -2.6,
+            2.2
+          ],
+          "facing": [
+            0,
+            -12
+          ]
+        }
+      },
+      "beats": [
+        {
+          "narrate": "Im Zug nach Hogwarts trifft Harry Ron, der sofort sein bester Freund wird. Und Hermine, die schon alle Schulbücher auswendig kann.",
+          "camera": {
+            "shot": "custom",
+            "from": [
+              1,
+              2.6,
+              9
+            ],
+            "to": [
+              0,
+              3.6,
+              6.5
+            ],
+            "look": [
+              0,
+              5,
+              -13
+            ]
+          }
+        },
+        {
+          "say": "ron",
+          "text": "Wahnsinn. Das ist also Hogwarts.",
+          "emotion": "surprised",
+          "actions": [
+            {
+              "who": "ron",
+              "do": "look_up"
+            }
+          ],
+          "camera": {
+            "shot": "medium",
+            "on": "ron",
+            "front": true
+          }
+        },
+        {
+          "say": "hermine",
+          "text": "Es wurde vor über tausend Jahren gegründet. Das steht in Geschichte Hogwarts. Habt ihr das etwa nicht gelesen?",
+          "emotion": "thinking",
+          "to": "ron"
+        },
+        {
+          "say": "ron",
+          "text": "Nein. Und ich hab auch nicht vor, das zu ändern.",
+          "emotion": "happy",
+          "actions": [
+            {
+              "who": "ron",
+              "do": "shrug"
+            }
+          ]
+        },
+        {
+          "narrate": "Der Sprechende Hut schickt alle drei nach Gryffindor. Harry fliegt so gut, dass er als jüngster Sucher seit hundert Jahren in die Mannschaft kommt."
+        },
+        {
+          "actions": [
+            {
+              "who": "harry",
+              "do": "walk",
+              "to": [
+                -0.8,
+                -9
+              ]
+            },
+            {
+              "who": "ron",
+              "do": "walk",
+              "to": [
+                0.6,
+                -8.5
+              ],
+              "delay": 0.3
+            },
+            {
+              "who": "hermine",
+              "do": "walk",
+              "to": [
+                1.8,
+                -9
+              ],
+              "delay": 0.5
+            }
+          ],
+          "camera": {
+            "shot": "follow",
+            "on": "ron"
+          }
+        }
+      ],
+      "vegetation": "sparse",
+      "seed": 31
+    },
+    {
+      "set": "interior",
+      "time": "night",
+      "chapter": "Ein verbotener Korridor",
+      "music": "mysterious",
+      "actors": {
+        "harry": {
+          "at": [
+            -1.5,
+            0.2
+          ]
+        },
+        "ron": {
+          "at": [
+            0.3,
+            1.8
+          ]
+        },
+        "hermine": {
+          "at": [
+            1.6,
+            -0.6
+          ]
+        }
+      },
+      "beats": [
+        {
+          "narrate": "Doch im dritten Stock entdecken die drei einen riesigen, dreiköpfigen Hund. Er steht auf einer Falltür und bewacht etwas."
+        },
+        {
+          "say": "hermine",
+          "text": "Der Stein der Weisen. Er macht unsterblich. Deshalb wird er so gut versteckt.",
+          "emotion": "worried",
+          "actions": [
+            {
+              "who": "hermine",
+              "do": "hold",
+              "item": "book"
+            }
+          ]
+        },
+        {
+          "say": "ron",
+          "text": "Und ich wette, Snape will ihn stehlen. Habt ihr gesehen, wie er Harry beim Quidditch angestarrt hat?",
+          "emotion": "angry"
+        },
+        {
+          "say": "harry",
+          "text": "Dumbledore ist heute Nacht nicht im Schloss. Wenn jemand es versucht, dann jetzt.",
+          "emotion": "worried",
+          "actions": [
+            {
+              "who": "harry",
+              "do": "think"
+            }
+          ]
+        },
+        {
+          "say": "hermine",
+          "text": "Dann gehen wir. Zusammen.",
+          "emotion": "angry",
+          "actions": [
+            {
+              "who": "hermine",
+              "do": "nod"
+            }
+          ],
+          "camera": {
+            "shot": "medium",
+            "on": "hermine",
+            "front": true
+          }
+        }
+      ]
+    },
+    {
+      "set": "cave",
+      "chapter": "Unter der Falltür",
+      "music": "mysterious",
+      "actors": {
+        "harry": {
+          "at": [
+            -7,
+            0.4
+          ],
+          "item": "torch"
+        },
+        "quirrell": {
+          "at": [
+            2.5,
+            -0.4
+          ],
+          "facing": "harry"
+        }
+      },
+      "beats": [
+        {
+          "narrate": "Ron opfert sich in einer gigantischen Schachpartie, Hermine löst ein Rätsel aus Zaubertränken. Den letzten Raum betritt Harry allein.",
+          "actions": [
+            {
+              "who": "harry",
+              "do": "walk",
+              "to": [
+                -1,
+                0.2
+              ]
+            }
+          ],
+          "camera": {
+            "shot": "front_tracking",
+            "on": "harry"
+          }
+        },
+        {
+          "say": "harry",
+          "text": "Sie? Aber ich dachte, Snape wollte den Stein!",
+          "emotion": "surprised"
+        },
+        {
+          "say": "quirrell",
+          "text": "Snape hat versucht, dich zu beschützen. Ich war es, Potter. Ich habe meinem Meister gedient.",
+          "emotion": "angry",
+          "actions": [
+            {
+              "who": "quirrell",
+              "do": "point"
+            }
+          ]
+        },
+        {
+          "narrate": "Unter Quirrells Turban verbirgt sich Voldemort, der Zauberer, der Harrys Eltern getötet hat. Doch der Stein landet in Harrys Tasche, weil er ihn finden, aber nicht benutzen will.",
+          "actions": [
+            {
+              "who": "harry",
+              "do": "hold",
+              "item": "diamond"
+            }
+          ],
+          "camera": {
+            "shot": "dolly_in",
+            "on": "harry"
+          }
+        },
+        {
+          "narrate": "Quirrell kann Harry nicht berühren, ohne zu verbrennen. Der Schutz seiner Mutter wirkt noch immer.",
+          "actions": [
+            {
+              "who": "quirrell",
+              "do": "cry"
+            }
+          ],
+          "camera": {
+            "shot": "two_shot",
+            "on": [
+              "harry",
+              "quirrell"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "set": "interior",
+      "time": "day",
+      "chapter": "Danach",
+      "music": "calm",
+      "actors": {
+        "harry": {
+          "at": [
+            -1.5,
+            1
+          ],
+          "pose": "lie"
+        },
+        "dumbledore": {
+          "at": [
+            1.3,
+            0.6
+          ]
+        }
+      },
+      "beats": [
+        {
+          "say": "dumbledore",
+          "text": "Deine Mutter hat ihr Leben gegeben, um dich zu retten. So eine Liebe hinterlässt ein Zeichen. Kein sichtbares, aber ein sehr starkes.",
+          "emotion": "happy"
+        },
+        {
+          "say": "harry",
+          "text": "Und der Stein?",
+          "emotion": "worried"
+        },
+        {
+          "say": "dumbledore",
+          "text": "Ist zerstört. Für einen gut geordneten Geist ist der Tod nur das nächste große Abenteuer.",
+          "actions": [
+            {
+              "who": "dumbledore",
+              "do": "nod"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set": "lake",
+      "time": "morning",
+      "chapter": "Ende des Schuljahres",
+      "music": "warm",
+      "build": [
+        {
+          "structure": "tower",
+          "at": [
+            -9,
+            -13
+          ]
+        },
+        {
+          "structure": "tower",
+          "at": [
+            9,
+            -13
+          ]
+        },
+        {
+          "structure": "wall",
+          "at": [
+            0,
+            -13
+          ],
+          "length": 13,
+          "height": 7,
+          "block": "stone_bricks"
+        }
+      ],
+      "actors": {
+        "harry": {
+          "at": [
+            0,
+            1
+          ]
+        },
+        "ron": {
+          "at": [
+            -1.8,
+            1.8
+          ]
+        },
+        "hermine": {
+          "at": [
+            1.8,
+            1.8
+          ]
+        },
+        "hagrid": {
+          "at": [
+            0,
+            -2.5
+          ]
+        }
+      },
+      "beats": [
+        {
+          "narrate": "Gryffindor gewinnt den Hauspokal. Für Mut, für Klugheit und für Freundschaft.",
+          "actions": [
+            {
+              "who": "ron",
+              "do": "celebrate"
+            },
+            {
+              "who": "hermine",
+              "do": "clap"
+            }
+          ],
+          "camera": {
+            "shot": "custom",
+            "from": [
+              0,
+              2.5,
+              8
+            ],
+            "to": [
+              0,
+              3,
+              6
+            ],
+            "look": [
+              0,
+              3,
+              -10
+            ]
+          }
+        },
+        {
+          "say": "harry",
+          "text": "Ich fahre nicht nach Hause. Nicht wirklich. Mein Zuhause ist jetzt hier.",
+          "emotion": "happy",
+          "to": "hagrid"
+        },
+        {
+          "actions": [
+            {
+              "who": "hagrid",
+              "do": "wave"
+            },
+            {
+              "who": "harry",
+              "do": "wave",
+              "delay": 0.4
+            }
+          ],
+          "camera": {
+            "shot": "crane",
+            "on": "harry"
+          },
+          "wait": 4
+        }
+      ],
+      "vegetation": "sparse",
+      "seed": 31
+    }
+  ]
+}

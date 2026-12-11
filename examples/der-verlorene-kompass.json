@@ -1,0 +1,80 @@
+{
+  "title": "Der verlorene Kompass",
+  "subtitle": "Eine kleine Geschichte aus dem Blockdorf",
+  "format": "vertical",
+  "language": "de",
+  "music": { "mood": "warm" },
+  "end_card": "Ende",
+  "cast": {
+    "mia": { "name": "Mia", "preset": "baumeisterin", "gender": "f" },
+    "jonas": { "name": "Jonas", "preset": "forscher", "gender": "m" },
+    "opa": { "name": "Opa Ludwig", "preset": "opa", "gender": "m", "rate": "-8%" },
+    "bello": { "type": "dog" }
+  },
+  "scenes": [
+    {
+      "set": "village",
+      "time": "morning",
+      "chapter": "Ein Morgen im Dorf",
+      "actors": {
+        "mia": { "at": [-1.2, 2] },
+        "jonas": { "at": [1.3, 2.4] },
+        "bello": { "at": [3, 4], "facing": "jonas" }
+      },
+      "beats": [
+        { "narrate": "Im kleinen Blockdorf am Waldrand beginnt ein ganz gewöhnlicher Morgen. Fast." },
+        { "say": "jonas", "text": "Mia, hast du meinen Kompass gesehen? Er war gestern Abend noch in meiner Tasche.", "emotion": "worried" },
+        { "say": "mia", "text": "Den mit dem goldenen Rand? Nein. Wo warst du denn zuletzt?", "emotion": "thinking", "actions": [{ "who": "mia", "do": "think" }] },
+        { "say": "jonas", "text": "Am Brunnen. Und dann bei Opa Ludwig.", "actions": [{ "who": "jonas", "do": "point" }] },
+        { "say": "mia", "text": "Dann fragen wir ihn. Komm!", "emotion": "happy" },
+        { "actions": [
+            { "who": "mia", "do": "walk", "to": [9, 0.6] },
+            { "who": "jonas", "do": "walk", "to": [9.6, -0.8], "delay": 0.4 },
+            { "who": "bello", "do": "run", "to": [8, 1.8], "delay": 0.2 }
+        ] }
+      ]
+    },
+    {
+      "set": "interior",
+      "time": "day",
+      "chapter": "Bei Opa Ludwig",
+      "actors": {
+        "opa": { "at": [2, -1], "pose": "stand" },
+        "mia": { "at": [-2.5, 0.5] },
+        "jonas": { "at": [-1.5, 1.8] }
+      },
+      "beats": [
+        { "camera": { "shot": "wide" }, "wait": 2.2 },
+        { "say": "opa", "text": "Na, ihr zwei? Ihr seht aus, als hättet ihr etwas verloren.", "emotion": "happy" },
+        { "say": "jonas", "text": "Meinen Kompass. Ohne ihn finde ich den Weg zur alten Mine nicht.", "emotion": "sad" },
+        { "say": "opa", "text": "Hm. Ein Kompass zeigt dir zwar den Norden. Aber den Weg findest du mit dem, was du schon weißt.", "emotion": "thinking", "actions": [{ "who": "opa", "do": "nod" }] },
+        { "say": "opa", "text": "Und vielleicht schaust du mal in deinen Rucksack. Die vordere Tasche.", "emotion": "happy" },
+        { "actions": [{ "who": "jonas", "do": "look_down" }], "camera": { "shot": "closeup", "on": "jonas", "front": true } },
+        { "actions": [{ "who": "jonas", "do": "hold", "item": "map" }, { "who": "jonas", "do": "emote", "emotion": "surprised" }], "camera": { "shot": "closeup", "on": "jonas", "front": true }, "wait": 1.5 },
+        { "say": "jonas", "text": "Oh. Da ist er ja. Und Opas alte Karte auch.", "emotion": "happy", "actions": [{ "who": "jonas", "do": "celebrate" }] },
+        { "say": "mia", "text": "Dann haben wir jetzt keine Ausrede mehr. Auf zur Mine!", "emotion": "happy", "actions": [{ "who": "mia", "do": "wave" }] }
+      ]
+    },
+    {
+      "set": "cave",
+      "chapter": "Die alte Mine",
+      "music": "mysterious",
+      "actors": {
+        "mia": { "at": [-9, 0.5], "item": "torch" },
+        "jonas": { "at": [-10.5, -0.5], "item": "pickaxe" }
+      },
+      "beats": [
+        { "actions": [
+            { "who": "mia", "do": "walk", "to": [-1, 0.8] },
+            { "who": "jonas", "do": "walk", "to": [0.5, -0.6], "delay": 0.3 }
+        ], "camera": { "shot": "front_tracking", "on": "mia" } },
+        { "say": "mia", "text": "Es ist so still hier unten.", "emotion": "worried", "actions": [{ "who": "mia", "do": "look_around" }] },
+        { "say": "jonas", "text": "Laut Karte müsste es genau hier sein.", "actions": [{ "who": "jonas", "do": "turn", "to": [2, -6] }] },
+        { "actions": [{ "who": "jonas", "do": "mine", "repeat": 2 }], "camera": { "shot": "medium", "on": "jonas" } },
+        { "say": "jonas", "text": "Mia! Schau dir das an!", "emotion": "surprised", "camera": { "shot": "low_angle", "on": "jonas" } },
+        { "say": "mia", "text": "Ein Diamant. Echt jetzt.", "emotion": "happy", "actions": [{ "who": "mia", "do": "clap" }] },
+        { "narrate": "Manchmal liegt das Wertvollste nicht am Ende der Suche, sondern darin, sie gemeinsam anzufangen.", "camera": { "shot": "crane", "on": "mia" } }
+      ]
+    }
+  ]
+}

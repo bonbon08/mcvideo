@@ -1,0 +1,74 @@
+{
+  "title": "Das Haus am See",
+  "format": "horizontal",
+  "language": "de",
+  "music": { "mood": "calm", "volume": 0.55 },
+  "end_card": "Ende",
+  "cast": {
+    "lena": { "name": "Lena", "preset": "forscherin", "gender": "f" },
+    "theo": { "name": "Theo", "preset": "bauer", "gender": "m" },
+    "keks": { "type": "cat" },
+    "schaf": { "type": "sheep" }
+  },
+  "scenes": [
+    {
+      "set": "lake",
+      "time": "day",
+      "chapter": "Ein leerer Platz am Wasser",
+      "build": [
+        { "structure": "house", "at": [0, -7], "rot": 0, "style": "birch", "id": "haus", "hidden": true }
+      ],
+      "actors": {
+        "lena": { "at": [-2, 1], "facing": [0, -7] },
+        "theo": { "at": [2, 1.5], "facing": [0, -7] },
+        "schaf": { "at": [6, 4], "facing": 200 }
+      },
+      "beats": [
+        { "narrate": "Lena und Theo hatten lange gespart. Für ein kleines Stück Land am See." },
+        { "say": "lena", "text": "Hier. Genau hier soll es stehen. Mit Blick aufs Wasser.", "emotion": "happy", "actions": [{ "who": "lena", "do": "point" }] },
+        { "say": "theo", "text": "Dann fangen wir an. Birkenholz, ein Fenster nach Osten und eine Laterne über der Tür.", "actions": [{ "who": "theo", "do": "hold", "item": "axe" }] },
+        { "actions": [
+            { "who": "theo", "do": "build", "target": "haus", "duration": 9 },
+            { "who": "theo", "do": "place", "repeat": 5 },
+            { "who": "lena", "do": "place", "repeat": 5 }
+        ] },
+        { "say": "theo", "text": "Nicht groß. Aber unseres.", "emotion": "happy", "camera": { "shot": "two_shot", "on": ["theo", "lena"] } }
+      ]
+    },
+    {
+      "set": "lake",
+      "time": "sunset",
+      "chapter": "Am Abend",
+      "build": [
+        { "structure": "house", "at": [0, -7], "rot": 0, "style": "birch" },
+        { "structure": "campfire", "at": [0, 2] }
+      ],
+      "actors": {
+        "lena": { "at": [-1.8, 2.6], "pose": "sit" },
+        "theo": { "at": [1.8, 2.4], "pose": "sit" },
+        "keks": { "at": [-0.5, 4], "pose": "sit", "facing": "lena" }
+      },
+      "beats": [
+        { "camera": { "shot": "orbit", "at": [0, 2], "dist": 7, "height": 3, "degrees": 40 }, "wait": 4 },
+        { "say": "lena", "text": "Weißt du noch, wie wir am Anfang nicht mal wussten, wo die Tür hin soll?", "emotion": "happy" },
+        { "say": "theo", "text": "Wir haben sie dreimal versetzt. Ich glaube, die Katze hat am Ende entschieden.", "emotion": "happy" },
+        { "actions": [{ "who": "keks", "do": "turn", "to": "theo" }], "camera": { "shot": "medium", "on": "keks", "front": true }, "wait": 1.5 },
+        { "narrate": "Manche Häuser baut man aus Holz. Dieses war auch aus Geduld gebaut.", "camera": { "shot": "crane" } }
+      ]
+    },
+    {
+      "set": "lake",
+      "time": "night",
+      "weather": "rain",
+      "transition": "fade",
+      "build": [
+        { "structure": "house", "at": [0, -7], "rot": 0, "style": "birch" },
+        { "structure": "campfire", "at": [0, 2] }
+      ],
+      "actors": {},
+      "beats": [
+        { "camera": { "shot": "establishing", "orbit": 8 }, "wait": 5 }
+      ]
+    }
+  ]
+}
